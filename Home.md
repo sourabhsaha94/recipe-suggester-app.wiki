@@ -14,3 +14,9 @@ The application will solve the following purpose:
 * Suggest recipes based on current inventory
 * Set reminders to get items when running low
 * Add items to shopping list when inventory is running low
+
+The application tech stack:
+* Python (recipe scraper using BeautifulSoup 4)
+* NodeJS (server to handle requests)
+* React (UI)
+* MongoDB (database to store recipe data)
